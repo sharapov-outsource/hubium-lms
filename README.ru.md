@@ -220,7 +220,7 @@ Hubium LMS умеет то, ради чего школы, вузы и компа
 ### Быстрый старт
 
 ```bash
-curl -fsSLO https://github.com/sharapov-outsource/hubium-lms/releases/latest/download/install-hubium.sh
+curl -fsSLO https://github.com/sharapov-outsource/hubium-lms/releases/download/v1.0.0-rc.4/install-hubium.sh
 sudo bash install-hubium.sh
 ```
 
